@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1644332153 source:c:\users\nirin\onedrive\bureau\produit\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1644333252 source:c:\users\nirin\onedrive\bureau\algo\produit\main.c
+	<stdio.h>
+	<stdlib.h>
+

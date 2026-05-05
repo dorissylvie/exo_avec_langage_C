@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1653462067 source:e:\workspace\c\strlen-chaine\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1652757781 source:e:\workspace\c\les_inverses\main.c
+	<stdio.h>
+	<stdlib.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1650206363 source:e:\workspace\c\equation\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

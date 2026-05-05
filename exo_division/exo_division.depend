@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1651034407 source:e:\workspace\c\exo_division\main.c
+	<stdio.h>
+	<stdlib.h>
+

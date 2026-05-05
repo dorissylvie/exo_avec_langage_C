@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1657097082 source:e:\workspace\c\algo_exo\main.c
+	<stdio.h>
+	<stdlib.h>
+
